@@ -1,6 +1,6 @@
-*Mana Boost
+* Mana Boost
 
-*Life Boost
+* Life Boost
 
 * Refilling
 
