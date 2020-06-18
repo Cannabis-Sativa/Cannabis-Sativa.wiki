@@ -5,7 +5,7 @@ Skill responsavel por fazer poções, com a skill alchemy gm você conseguirá f
 Com um pester and mortar na bag, pegue bastante nightshade e empty botles e macroe fazendo Lesser Poison até virar GM na skil.
 
 ## Craft
-DESCRIÇÃO	SKILL	RECURSO
+*** DESCRIÇÃO	SKILL	RECURSO
 Agility Potion	ALCHEMY 15.1, Mortar & Pestle	1 Blood Moss, 1 Empty Alchemist Bottle
 Greater Agility Potion	ALCHEMY 50.1, Mortar & Pestle	3 Blood Moss, 1 Empty Alchemist Bottle
 Lesser Cure	ALCHEMY 0.1	1 Garlic, 1 Empty Alchemist Bottle
@@ -33,4 +33,5 @@ Total Mana Refresh	ALCHEMY 70.0, Mortar & Pestle	6 Eye of Newt, 1 Empty Alchemis
 Antidote potion	ALCHEMY 70.0, Mortar & Pestle	8 Dragons Blood, 1 Empty Alchemist Bottle
 Great Mana Boost	ALCHEMY 70.0, Mortar & Pestle	6 Fertile Dirt, 6 Eye of Newt, 1 Empty Alchemist Bottle
 Great Life Boost	ALCHEMY 70.0, Mortar & Pestle	6 Obsidian, 6 Mandrake, 6 Ginseng, 1 Empty Alchemist Bottle
-Great Refilling	ALCHEMY 70.0, Mortar & Pestle	6 Bloodspawn, 6 Eye of Newt, 6 Mandrake, 6 Ginseng, 1 Empty Alchemist Bottle* 
+Great Refilling	ALCHEMY 70.0, Mortar & Pestle	6 Bloodspawn, 6 Eye of Newt, 6 Mandrake, 6 Ginseng, 1 Empty Alchemist Bottle
+
