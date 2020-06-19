@@ -1,5 +1,5 @@
 # Funções
-*Tem efeito duplo na pancada dependendo da skill de combat, tirando outros status junto da life por exemplo;
+* Tem efeito duplo na pancada dependendo da skill de combat, tirando outros status junto da life por exemplo;
 ## Fencing
 * Usando armas fencing você tira uma quantidade X de stamina do seu oponente. O tanto de stamina tirado depende do dano da arma + quantidade de destreza que seu personagem tem.
 ## Swordsmainship
